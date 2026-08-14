@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "National Means-cum-Merit Scholarship",
+    "level": "School",
+    "description": "Scholarship support for meritorious school students.",
+    "eligibility": "Class 8 students from eligible income category.",
+    "benefit": "Financial scholarship support.",
+    "website": "https://scholarships.gov.in"
+  },
+  {
+    "id": 2,
+    "name": "Post Matric Scholarship",
+    "level": "College",
+    "description": "Scholarship for eligible college students.",
+    "eligibility": "Eligible students from reserved or low-income categories.",
+    "benefit": "Tuition and maintenance support.",
+    "website": "https://scholarships.gov.in"
+  }
+]

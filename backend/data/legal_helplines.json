@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "category": "Cyber Crime",
+    "problem": "Online fraud, hacking, fake profile, UPI scam.",
+    "guidance": "Report immediately on the official cybercrime portal and contact 1930 for financial fraud.",
+    "helpline": "1930",
+    "website": "https://cybercrime.gov.in"
+  },
+  {
+    "id": 2,
+    "category": "Women Safety",
+    "problem": "Harassment, domestic violence, unsafe situation.",
+    "guidance": "Call emergency helpline and approach nearby police station or women helpline.",
+    "helpline": "1091",
+    "website": "https://services.india.gov.in"
+  },
+  {
+    "id": 3,
+    "category": "Consumer Complaint",
+    "problem": "Online shopping fraud, defective products, service issues.",
+    "guidance": "Contact consumer helpline or file complaint through official consumer portal.",
+    "helpline": "1915",
+    "website": "https://consumerhelpline.gov.in"
+  }
+]

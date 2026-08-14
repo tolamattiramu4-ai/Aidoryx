@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "category": "Road Damage",
+    "priority": "Medium",
+    "department": "Public Works Department"
+  },
+  {
+    "id": 2,
+    "category": "Garbage Issue",
+    "priority": "Medium",
+    "department": "Municipal Corporation"
+  },
+  {
+    "id": 3,
+    "category": "Water Leakage",
+    "priority": "High",
+    "department": "Water Supply Department"
+  },
+  {
+    "id": 4,
+    "category": "Street Light Issue",
+    "priority": "Medium",
+    "department": "Electricity Department"
+  },
+  {
+    "id": 5,
+    "category": "Drainage Problem",
+    "priority": "High",
+    "department": "Municipal Corporation"
+  },
+  {
+    "id": 6,
+    "category": "Electricity Problem",
+    "priority": "High",
+    "department": "Electricity Department"
+  }
+]

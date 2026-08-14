@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Local Police Station",
+    "city": "Bengaluru",
+    "phone": "100",
+    "emergency": "112",
+    "address": "Bengaluru, Karnataka",
+    "latitude": 12.9716,
+    "longitude": 77.5946
+  },
+  {
+    "id": 2,
+    "name": "Traffic Police Station",
+    "city": "Bengaluru",
+    "phone": "103",
+    "emergency": "112",
+    "address": "Bengaluru Traffic Division",
+    "latitude": 12.9767,
+    "longitude": 77.5713
+  }
+]

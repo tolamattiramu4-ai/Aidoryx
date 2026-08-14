@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "city": "Bengaluru",
+    "alert_type": "Rain",
+    "severity": "Medium",
+    "message": "Possible rainfall. Carry umbrella and avoid waterlogged areas.",
+    "source": "IMD / Disaster Alert API",
+    "updated_at": "2026-04-30"
+  },
+  {
+    "id": 2,
+    "city": "Bengaluru",
+    "alert_type": "Heat",
+    "severity": "Low",
+    "message": "Stay hydrated and avoid direct sunlight during afternoon.",
+    "source": "IMD / Disaster Alert API",
+    "updated_at": "2026-04-30"
+  }
+]

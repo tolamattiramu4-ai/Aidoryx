@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Health",
+    "description": "Health insurance support for eligible families.",
+    "eligibility": "Economically weaker families as per official eligibility.",
+    "benefit": "Health coverage support",
+    "website": "https://pmjay.gov.in",
+    "helpline": "14555"
+  },
+  {
+    "id": 2,
+    "name": "PM Kisan Samman Nidhi",
+    "category": "Farmer",
+    "description": "Income support scheme for eligible farmer families.",
+    "eligibility": "Eligible farmer families.",
+    "benefit": "Financial assistance.",
+    "website": "https://pmkisan.gov.in",
+    "helpline": "155261"
+  },
+  {
+    "id": 3,
+    "name": "Pradhan Mantri Awas Yojana",
+    "category": "Housing",
+    "description": "Housing support for eligible families.",
+    "eligibility": "Eligible urban and rural households.",
+    "benefit": "Housing assistance.",
+    "website": "https://pmaymis.gov.in",
+    "helpline": "011-23060484"
+  }
+]

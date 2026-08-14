@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Government Hospital Bengaluru",
+    "type": "Government Hospital",
+    "city": "Bengaluru",
+    "phone": "108",
+    "address": "Bengaluru, Karnataka",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "available_24_7": true
+  },
+  {
+    "id": 2,
+    "name": "Primary Health Centre",
+    "type": "Clinic",
+    "city": "Bengaluru",
+    "phone": "104",
+    "address": "Local PHC Area, Bengaluru",
+    "latitude": 12.9352,
+    "longitude": 77.6245,
+    "available_24_7": false
+  }
+]

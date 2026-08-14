@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "AI Engineer",
+    "category": "Technology",
+    "skills": ["Python", "Machine Learning", "Deep Learning", "APIs"],
+    "qualification": "BE/BTech/BCA/MCA or equivalent skills.",
+    "salary_range": "4 LPA - 20 LPA",
+    "roadmap": "Python → DSA → ML → Deep Learning → LLMs → Projects"
+  },
+  {
+    "id": 2,
+    "title": "Data Analyst",
+    "category": "Technology",
+    "skills": ["Excel", "SQL", "Power BI", "Python"],
+    "qualification": "Any degree with data skills.",
+    "salary_range": "3 LPA - 12 LPA",
+    "roadmap": "Excel → SQL → Statistics → Power BI → Python → Projects"
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Developer",
+    "category": "Technology",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "FastAPI"],
+    "qualification": "Any degree with strong project skills.",
+    "salary_range": "3 LPA - 15 LPA",
+    "roadmap": "HTML → CSS → JavaScript → React → Backend → Database → Deployment"
+  }
+]

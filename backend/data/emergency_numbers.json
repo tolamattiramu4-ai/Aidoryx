@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "service": "National Emergency",
+    "number": "112",
+    "description": "Single emergency number for police, fire, and ambulance support."
+  },
+  {
+    "id": 2,
+    "service": "Police",
+    "number": "100",
+    "description": "Police emergency support."
+  },
+  {
+    "id": 3,
+    "service": "Fire",
+    "number": "101",
+    "description": "Fire emergency support."
+  },
+  {
+    "id": 4,
+    "service": "Ambulance",
+    "number": "108",
+    "description": "Ambulance emergency support."
+  },
+  {
+    "id": 5,
+    "service": "Cyber Crime",
+    "number": "1930",
+    "description": "Financial cyber fraud helpline."
+  },
+  {
+    "id": 6,
+    "service": "Women Helpline",
+    "number": "1091",
+    "description": "Emergency support for women safety."
+  }
+]

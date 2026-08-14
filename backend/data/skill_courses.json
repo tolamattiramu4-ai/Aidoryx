@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "AI and Machine Learning Roadmap",
+    "category": "AI",
+    "duration": "6 months",
+    "skills": ["Python", "ML", "Deep Learning", "LLMs"],
+    "free_resources": ["NPTEL", "SWAYAM", "YouTube", "Kaggle"]
+  },
+  {
+    "id": 2,
+    "title": "Full Stack Web Development",
+    "category": "Web Development",
+    "duration": "4 months",
+    "skills": ["HTML", "CSS", "JavaScript", "React", "FastAPI"],
+    "free_resources": ["freeCodeCamp", "MDN", "React Docs"]
+  },
+  {
+    "id": 3,
+    "title": "Data Analytics Roadmap",
+    "category": "Data",
+    "duration": "4 months",
+    "skills": ["Excel", "SQL", "Power BI", "Python"],
+    "free_resources": ["Microsoft Learn", "Kaggle", "YouTube"]
+  }
+]
